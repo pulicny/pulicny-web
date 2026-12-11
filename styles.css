@@ -506,6 +506,14 @@ html:not(.js) .menu-btn { display: none; }
   border-bottom: 1px solid #26324A;
 }
 .rm-title { font-family: var(--font-head); font-weight: 700; font-size: 1rem; }
+.rm-top { flex-wrap: wrap; row-gap: var(--space-2); }
+.rm-title { min-width: 0; }
+.hero-grid > * { min-width: 0; }
+
+/* German has long compound words: let them hyphenate so nothing overflows narrow columns */
+html:lang(de) body { -webkit-hyphens: auto; hyphens: auto; }
+html:lang(de) .rm-label { -webkit-hyphens: auto; hyphens: auto; }
+html:lang(de) h1 { -webkit-hyphens: manual; hyphens: manual; }
 .rm-legend { display: inline-flex; align-items: center; gap: var(--space-2); font-size: var(--text-sm); color: var(--color-on-ink-muted); }
 
 .rm-grid {
@@ -659,7 +667,7 @@ html:not(.js) .menu-btn { display: none; }
   transform: translateX(var(--x, 0px));
   transition: transform 220ms var(--ease-out);
 }
-@media (max-width: 479px) {
+@media (max-width: 479px), (min-width: 1024px) and (max-width: 1279px) {
   .rm-site span { display: none; }
 }
 @media (hover: none) { .rm-foot { display: none; } }

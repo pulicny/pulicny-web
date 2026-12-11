@@ -6,7 +6,7 @@
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
   /* ------------------------------------------------------------------------
-     1. Translations. Slovak lives in the HTML; English is defined here.
+     1. Translations. Slovak lives in the HTML; English and German are defined here.
      ------------------------------------------------------------------------ */
   const PH = (text) => `<mark class="ph">${text}</mark>`;
 
@@ -141,6 +141,128 @@
     "footer.topAria": "pulicny – back to top",
   };
 
+  const DE = {
+    "meta.title": "pulicny · Peter Uličný – IT-Programmmanagement",
+    "meta.desc": "Ing. Peter Uličný – IT Program Manager: Rechenzentrumsmigrationen, Ablösung von Legacy-Technologien, Divestitures, Hardware-Refresh, Applikationsrationalisierung und KI-Projekte. PRINCE2 Practitioner, ITIL.",
+    "skip": "Zum Inhalt springen",
+    "brand.aria": "pulicny – Startseite",
+    "nav.aria": "Hauptnavigation",
+    "nav.about": "Über mich",
+    "nav.services": "Leistungen",
+    "nav.approach": "Vorgehen",
+    "nav.experience": "Erfahrung",
+    "nav.contact": "Kontakt",
+    "nav.menu": "Menü",
+    "hero.role": "IT Program Manager",
+    "hero.title": "Ich führe IT&#8209;Programme von der Strategie bis zum&nbsp;Go&#8209;live.",
+    "hero.lead": "Ich leite bereichsübergreifende IT-Programme: Rechenzentrumsmigrationen, die Ablösung von Legacy-Technologien, Divestitures, Hardware-Refresh und digitale Innovation einschließlich KI. Infrastruktur-, Architektur-, Security-, Applikations- und Betriebsteams koordiniere ich als ein Ganzes, damit das Management jederzeit ein ehrliches Bild vom Stand hat.",
+    "hero.cta1": "Lassen Sie uns sprechen",
+    "cv.download": "CV herunterladen",
+    "cv.downloadLong": "Lebenslauf herunterladen (PDF, Englisch)",
+    "cv.file": "PDF herunterladen",
+    "rm.title": "Rechenzentrumsmigration",
+    "rm.siteA": "Alter Standort",
+    "rm.siteB": "Neuer Standort",
+    "rm.legend": "Meilenstein",
+    "rm.l1": "Inventar und Abhängigkeiten",
+    "rm.l2": "Aufbau Standort B",
+    "rm.l3": "Migrationswellen A&nbsp;→&nbsp;B",
+    "rm.l4": "Tests und Cutover",
+    "rm.l5": "Rückbau Standort A",
+    "rm.today": "Heute",
+    "rm.hint": "Bewegen Sie den Cursor über die Roadmap",
+    "mig.label": "Was ich leite",
+    "mig.title": "Vom alten Rechenzentrum zur neuen&nbsp;Infrastruktur",
+    "mig.hint": "Wischen Sie das Bild zur Seite, um alles zu sehen.",
+    "mig.s1t": "Altes Rechenzentrum",
+    "mig.s1d": "Applikationsinventar, Rationalisierung und schrittweiser Rückbau nicht mehr benötigter Infrastruktur.",
+    "mig.s2t": "Migrationswellen",
+    "mig.s2d": "Applikationen und Daten wandern in Wellen entlang ihrer Abhängigkeiten, jede mit Cutover- und Rollback-Plan.",
+    "mig.s3t": "Neues RZ und Hardware-Refresh",
+    "mig.s3d": "Neue Infrastruktur, erneuerte Hardware und ein Betrieb, der die Services übernehmen kann.",
+    "mig.s4t": "KI-Workloads",
+    "mig.s4d": "Infrastruktur und Umsetzung für Projekte, die KI in den Betrieb bringen.",
+    "about.photoAlt": "Peter Uličný, Porträt",
+    "about.label": "Über mich",
+    "about.title": "Ich bringe Business, IT und Lieferanten zu einem Team zusammen.",
+    "about.p1": "Ich habe mehr als 12 Jahre Erfahrung in der IT: Technologiebetrieb, Infrastrukturtransformation, Service Transition und die Umsetzung unternehmensweiter Programme. Heute leite ich als IT Program Manager bei Diebold Nixdorf bereichsübergreifende Initiativen – Rechenzentrumsmigrationen, die Ablösung von Legacy-Technologien, Divestitures und digitale Innovation.",
+    "about.p2": "Zuvor habe ich als Service Transition Manager den Aufbau von IT-Infrastruktur und die Überführung von Services in den Betrieb für internationale Kunden aus Banking und Retail verantwortet, zum Beispiel einen umfangreichen Austausch von Zahlungsterminals in Europa. Bei T-Systems habe ich Kapazitäten für Cloud-Plattformen geplant. Ich bin zertifizierter PRINCE2 Practitioner und habe die ITIL Foundation.",
+    "about.v1t": "Der echte Stand statt grüner Ampeln",
+    "about.v1d": "Ich berichte, wo das Programm wirklich steht, auch wenn es unbequem ist. So kann das Management auf Basis von Fakten entscheiden.",
+    "about.v2t": "Entscheidungen zur richtigen Zeit",
+    "about.v2d": "Risiken und Abhängigkeiten spreche ich früh an, solange sie noch günstig zu lösen sind. Nicht eine Woche vor dem Migrationswochenende.",
+    "about.v3t": "Ein Betrieb, der übernehmen kann",
+    "about.v3d": "Ein Projekt endet nicht mit dem Go-live. Ich übergebe mit Dokumentation, Abnahmekriterien und einem vorbereiteten Support-Team.",
+    "services.label": "Leistungen",
+    "services.title": "Wobei ich Sie unterstütze",
+    "services.lead": "Mein Schwerpunkt sind IT-Infrastruktur und Transformation. Ich arbeite als Programm- oder Projektmanager, projektbezogen oder langfristig, direkt in Ihrem Team.",
+    "s1.t": "Rechenzentrumsmigrationen",
+    "s1.d": "Verlagerung von Workloads, Applikationen und Services in ein anderes Rechenzentrum, eine Private Cloud oder zu einem externen Provider. Discovery, Architektur- und Infrastrukturabhängigkeiten, Migrationswellen, Cutover und Servicekontinuität.",
+    "s1.o": "Plan der Migrationswellen · Abhängigkeitskarte · Cutover- und Rollback-Plan",
+    "s2.t": "Applikationsrationalisierung und Ablösung von Legacy-Systemen",
+    "s2.d": "Applikationsinventar, Ownership, Geschäftswert, Hosting und Lizenzen. Die Entscheidung, was bleibt, zusammengeführt, verlagert oder abgeschaltet wird, und die sichere Ablösung von Legacy-Systemen einschließlich Identitäten, Servern und Servicekonten.",
+    "s2.o": "Applikationsinventar · Abschaltkandidaten · Abschaltplan",
+    "s3.t": "Hardware-Refresh und Rollouts",
+    "s3.d": "Austausch von Geräten am Ende ihres Lebenszyklus, etwa Netzwerk-Switches und WLAN: Priorisierung der Standorte, Begehungen, Design, Beschaffung, Installation und Tests ohne Unterbrechung des Betriebs.",
+    "s3.o": "PSP und Standortbudgets · Zeitplan je Standort · Risiken und Issues",
+    "s4.t": "Divestitures und Standortschließungen",
+    "s4.d": "Herauslösen der IT eines Unternehmensteils bei Verkauf oder Schließung eines Standorts: Assets und Geräte, Infrastruktur und Applikationen, Lizenzen, Überführung der Anwender, Rückbau und Day-1-Readiness.",
+    "s4.o": "IT-Übergangsplan · Day-1-Readiness · Rückbau der Infrastruktur",
+    "s5.t": "Umsetzung von KI-Projekten",
+    "s5.d": "Koordination der IT-Umsetzung von KI-Lösungen: MVP-Scope, Infrastruktur, Zugänge, Integrationen, Sprintplanung, Abhängigkeiten und Rollout-Readiness.",
+    "s5.o": "MVP-Scope · Umsetzungsplan · Rollout-Readiness",
+    "s6.t": "Service Transition",
+    "s6.d": "Ich übergebe eine neue Lösung so, dass der Support sie ab dem ersten Tag übernehmen kann: Betriebsbereitschaft, Support-Dokumentation und Abnahmekriterien nach ITIL.",
+    "s6.o": "Transition-Plan · Abnahme-Checklisten · Support-Dokumentation",
+    "approach.label": "Vorgehen",
+    "approach.title": "Vier Schritte, ein Rhythmus",
+    "approach.lead": "Jedes Programm ist anders, aber der Weg, die Dinge unter Kontrolle zu halten, ist immer derselbe.",
+    "approach.aria": "Phasen der Zusammenarbeit",
+    "a1.tab": "Verstehen",
+    "a2.tab": "Planen",
+    "a3.tab": "Umsetzen",
+    "a4.tab": "Übergeben",
+    "a.out": "Ergebnisse",
+    "a1.d": "Ziele, Stakeholder, Rahmenbedingungen und Risiken. Zuerst erfassen wir, was existiert und was wovon abhängt, und klären, was Erfolg bedeutet.",
+    "a1.o": "<li>Projektauftrag</li><li>Inventar und Abhängigkeitskarte</li><li>Erstes Risikoregister</li>",
+    "a2.d": "Ein realistischer Plan mit klaren Meilensteinen, Verantwortlichkeiten und Budget. Abhängigkeiten zwischen Teams und Lieferanten sind vom ersten Tag an sichtbar.",
+    "a2.o": "<li>Roadmap und Zeitplan</li><li>Verantwortlichkeitsmatrix (RACI)</li><li>Budget und Governance-Modell</li>",
+    "a3.d": "Ein stabiler Steuerungsrhythmus, transparentes Reporting und Entscheidungen zur richtigen Zeit. Probleme löse ich, solange sie noch klein sind.",
+    "a3.o": "<li>Regelmäßige Statusberichte</li><li>Change- und Risikomanagement</li><li>Unterlagen für den Lenkungsausschuss</li>",
+    "a4.d": "Ein reibungsloser Go-live, die Übergabe an den Betrieb und eine Bewertung des Nutzens. Der Support weiß, was er übernimmt, und die Organisation weiß, wie es weitergeht.",
+    "a4.o": "<li>Cutover- und Go-live-Plan</li><li>Übergabe an den Betrieb</li><li>Review und Lessons Learned</li>",
+    "exp.label": "Erfahrung",
+    "exp.title": "Wo ich gearbeitet habe",
+    "exp.cta": "Vollständiges Profil auf LinkedIn",
+    "e1.period": "Aktuelle Position",
+    "e1.co": "Diebold Nixdorf · Košice",
+    "e1.d": "Ich verantworte Programmpläne, Meilensteine und Delivery-Governance. Ich koordiniere Infrastruktur-, Architektur-, Security-, Applikations- und Betriebsteams, steuere RAID, Abhängigkeiten, Entscheidungen, Change Control und Management-Reporting und treibe Migrationsbereitschaft, Cutover, Servicekontinuität und die Übergabe an den Betrieb voran.",
+    "e1.p": "<li><strong>Rechenzentrumsmigration zu einem externen Provider</strong><span class=\"tl-status\">läuft</span><span class=\"tl-pd\">Verlagerung der produktiven Workloads und Services eines gesamten Rechenzentrums zu einem externen Provider: Discovery, Architektur- und Infrastrukturabhängigkeiten, Migrations-Governance, Lieferantensteuerung, Kontinuität, Security und Übergabe an den Betrieb. Mehrere parallele Streams über Geschäftsbereiche, interne IT und Entwicklungsumgebungen.</span></li><li><strong>Ablösung einer Legacy-Active-Directory-Domäne</strong><span class=\"tl-status\">läuft</span><span class=\"tl-pd\">Ablösung einer Legacy-Domäne einschließlich der Abhängigkeiten von Identitäten, Servern, Netzwerk, Storage, Applikationen und Servicekonten, um Sicherheits- und Betriebsrisiken zu senken.</span></li><li><strong>KI-Lösung für die Logistiksteuerung</strong><span class=\"tl-status\">läuft</span><span class=\"tl-pd\">Koordination der IT-Umsetzung einer KI-gestützten Lösung für Transparenz und Entscheidungsunterstützung in der Logistik: MVP-Scope, Infrastruktur, Zugänge, Integrationen, Sprintplanung und Rollout-Readiness.</span></li><li><strong>IT-Übergang bei einem Divestiture</strong><span class=\"tl-status\">2026</span><span class=\"tl-pd\">Governance des IT-Übergangs bei der Übergabe des Betriebs in einem Land an einen Partner: Assets und Geräte, Infrastruktur und Applikationen, Lizenzen, Überführung der Anwender, Rückbau und Day-1-Readiness, einschließlich Datenlöschung, Netzabschaltung und Abtransport der Geräte.</span></li><li><strong>Migration von Kundenservices in die Private Cloud</strong><span class=\"tl-status\">abgeschlossen, 2026</span><span class=\"tl-pd\">Verlagerung von Kundenservices aus regionaler Infrastruktur in die Private Cloud des Unternehmens. Alle Kunden migriert und Altabhängigkeiten entfernt.</span></li><li><strong>Globale Erneuerung der Netzwerkinfrastruktur</strong><span class=\"tl-status\">2024–2025</span><span class=\"tl-pd\">Austausch von Netzwerk-Switches und WLAN-Infrastruktur am Ende des Lebenszyklus: Priorisierung der Standorte, Begehungen, Design, Beschaffung, Installation und Tests. Scope, PSP, Standortbudgets sowie Unterstützung bei der Verlagerung von Fertigungsbereichen ohne Produktionsunterbrechung.</span></li><li><strong>Applikationsrationalisierung über Geschäftsbereiche hinweg</strong><span class=\"tl-status\">2024–2025</span><span class=\"tl-pd\">Bewertung der Applikationsinventare mehrerer Geschäftsbereiche – Ownership, Geschäftswert, Hosting und Lizenzen – Triage und Identifikation von Abschaltkandidaten.</span></li>",
+    "e2.d": "Projekte zum Aufbau von IT-Infrastruktur für Banking und Retail sowie die Überführung von IT-Services vom Design in den Betrieb: Betriebsbereitschaft, Support-Dokumentation, Abnahmekriterien und Einhaltung von Sicherheitsrichtlinien. Ich habe eine Webanwendung entwickelt, die Rollout- und Transition-Management automatisiert (Quickbase).",
+    "e2.p": "<li><strong>Austausch von Zahlungsterminals</strong> – ein umfangreiches Programm für einen internationalen Kunden in Europa.</li><li><strong>Managed Service für Geldautomaten</strong> – Einführung eines Service zur Überwachung und Verwaltung des Geldautomatennetzes einer großen Bank in Großbritannien.</li><li><strong>SaaS-Plattform für eine Bank</strong> – Einführung einer SaaS-Plattform für eine internationale Bank einschließlich Aufbau der IT-Infrastruktur.</li><li><strong>Rollout für eine Handelskette</strong> – Entwicklung, Betrieb und Support einer Quickbase-Anwendung während eines Rollouts in Frankreich.</li>",
+    "e3.d": "Kapazitätsplanung für Cloud-Plattformen auf Basis von Auslastung und Prognosen, Hardwareprognosen, Kapazitätsstrategie mit Lieferanten und CAPEX-Investitionen. Aufbau des Kapazitätsprozesses für neue Cloud-Produkte einschließlich Schwellenwerten und KPIs.",
+    "e4.d": "Interne Bestellungen, Freigabe technischer Konzepte und Dokumentenmanagement.",
+    "exp.certT": "Zertifizierungen",
+    "exp.toolsT": "Tools",
+    "exp.tools": "Microsoft Project, Planner (Basic und Premium), Microsoft Lists, SharePoint und Teams, Excel / Gantt / RAID, Power Automate, OneNote und Visio, Quickbase, Jira, Asana, Monday.com",
+    "exp.courseT": "Weiterbildung",
+    "exp.courses": "<li>Agile Practice Workshop, PSM</li><li>Change Management</li><li>Effektive Kommunikation, Verhandlung und Präsentation</li><li>Advanced Excel, HP Service Manager 9</li><li>CCNA Foundation 1–4, IPv6, Quickbase University</li>",
+    "exp.eduT": "Ausbildung",
+    "exp.edu": "<li>Ing. (Master) – Technische Universität Košice <span>2014</span></li><li>Bc. (Bachelor) – Technische Universität Košice <span>2012</span></li>",
+    "exp.langT": "Sprachen",
+    "exp.lang": "<li>Slowakisch <span>Muttersprache</span></li><li>Englisch <span>C1</span></li><li>Deutsch <span>A2</span></li>",
+    "contact.label": "Kontakt",
+    "contact.title": "Haben Sie ein Programm, das eine sichere Führung braucht?",
+    "contact.lead": "Schreiben Sie mir, worum es geht. Ich melde mich, und wir vereinbaren ein kurzes Kennenlerngespräch.",
+    "contact.cta": "Schreiben Sie mir eine E-Mail",
+    "contact.emailT": "E-Mail",
+    "contact.phoneT": "Telefon",
+    "contact.locT": "Standort",
+    "contact.loc": "Košice · vor Ort und remote",
+    "footer.top": "Nach oben",
+    "footer.topAria": "pulicny – nach oben",
+  };
+
   const nodes = Array.from(document.querySelectorAll("[data-i18n]"));
   const ariaNodes = Array.from(document.querySelectorAll("[data-i18n-aria]"));
   const altNodes = Array.from(document.querySelectorAll("[data-i18n-alt]"));
@@ -164,7 +286,7 @@
     if (!(k in SK)) SK[k] = el.getAttribute("alt");
   });
 
-  const DICT = { sk: SK, en: EN };
+  const DICT = { sk: SK, en: EN, de: DE };
   const langButtons = Array.from(document.querySelectorAll("[data-lang]"));
 
   function setLang(lang, persist) {
@@ -187,7 +309,7 @@
   // Initial language: ?lang= in URL, then saved choice, else Slovak.
   let initial = new URLSearchParams(location.search).get("lang");
   if (!initial) { try { initial = localStorage.getItem("nv-lang"); } catch (e) { initial = null; } }
-  if (initial === "en") setLang("en", false);
+  if (initial === "en" || initial === "de") setLang(initial, false);
 
   /* ------------------------------------------------------------------------
      2. Header: scrolled state, mobile menu, active section
