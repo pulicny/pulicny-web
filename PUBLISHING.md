@@ -9,7 +9,7 @@ požiadať Claude: „urob krok X z PUBLISHING.md“.
 | --- | --- | --- |
 | Uložené verzie webu (história všetkých zmien) | GitHub, repozitár `pulicny-web` | zadarmo |
 | Hosting (kde web beží) | GitHub Pages | zadarmo |
-| Doména `pulicny.sk` | slovenský registrátor (napr. Websupport, WebHouse, Active24) | ročný poplatok registrátorovi |
+| Doména `pulicny.eu` | Websupport | ročný poplatok registrátorovi |
 | Nasadenie novej verzie | ručne, tlačidlom **Run workflow** na GitHube | zadarmo |
 
 - **Ručné nasadenie:** uložením zmeny sa web nezmení. Na internet ide až verzia, ktorú vyberiete
@@ -28,7 +28,7 @@ požiadať Claude: „urob krok X z PUBLISHING.md“.
 ### A1. Účet na GitHube
 1. Otvorte <https://github.com/signup> a vytvorte si účet.
 2. Zvoľte si používateľské meno, napríklad `pulicny`. Bez vlastnej domény bude web na adrese
-   `https://<meno>.github.io/pulicny-web/`.
+   `https://pulicny.github.io/pulicny-web/`.
 3. Zapnite si dvojfaktorové overenie (Settings → Password and authentication). GitHub ho
    aj tak bude vyžadovať.
 
@@ -59,10 +59,10 @@ Lokálny repozitár je už pripravený (priečinok `WEB`).
 2. Do poľa „Version to publish“ nechajte `main` → zelené **Run workflow**.
 3. Po 1–2 minútach sa objaví zelená fajka. Adresa webu je v Settings → Pages.
 
-### A6. Vlastná doména `pulicny.sk`
-1. Kúpte doménu `pulicny.sk` u registrátora. Hosting nekupujte, stačí doména.
+### A6. Vlastná doména `pulicny.eu`
+1. Kúpte doménu `pulicny.eu` u registrátora. Hosting nekupujte, stačí doména.
 2. Overenie domény (ochrana pred zneužitím): na GitHube kliknite na profilovú fotku →
-   **Settings** → **Pages** → **Add a domain** → `pulicny.sk`. GitHub zobrazí TXT záznam,
+   **Settings** → **Pages** → **Add a domain** → `pulicny.eu`. GitHub zobrazí TXT záznam,
    ktorý pridáte v DNS u registrátora, a potom kliknete **Verify**.
 3. V DNS nastaveniach domény u registrátora pridajte:
 
@@ -76,10 +76,10 @@ Lokálny repozitár je už pripravený (priečinok `WEB`).
    | AAAA | `@` | `2606:50c0:8001::153` |
    | AAAA | `@` | `2606:50c0:8002::153` |
    | AAAA | `@` | `2606:50c0:8003::153` |
-   | CNAME | `www` | `<vaše-meno>.github.io` |
+   | CNAME | `www` | `pulicny.github.io` |
 
    Ak tam registrátor má staré A záznamy (napríklad parkovaciu stránku), zmažte ich.
-4. V repozitári → Settings → Pages → **Custom domain**: `pulicny.sk` → Save.
+4. V repozitári → Settings → Pages → **Custom domain**: `pulicny.eu` → Save.
 5. Keď GitHub ukáže, že DNS je v poriadku (zvyčajne do niekoľkých hodín, niekedy až 24 h),
    zaškrtnite **Enforce HTTPS**.
 
@@ -106,7 +106,7 @@ Lokálny repozitár je už pripravený (priečinok `WEB`).
    Postup je rovnaký ako v kroku A7.
 5. **Nasadenie.** Actions → **Deploy website** → **Run workflow** → do poľa napíšte štítok
    (napr. `v1.1`) → **Run workflow**.
-6. **Kontrola na internete.** Otvorte `https://pulicny.sk`. Prehliadač si môže pamätať starú
+6. **Kontrola na internete.** Otvorte `https://pulicny.eu`. Prehliadač si môže pamätať starú
    verziu, preto obnovte stránku: Cmd+Shift+R.
 
 ### Návrat na staršiu verziu
