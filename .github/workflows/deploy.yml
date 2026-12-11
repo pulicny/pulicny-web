@@ -1,0 +1,49 @@
+# Manual deploy to GitHub Pages.
+# Actions tab -> "Deploy website" -> "Run workflow" -> enter a version tag (e.g. v1.0) or "main".
+name: Deploy website
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version to publish: a tag such as v1.0, or main for the latest saved state"
+        required: true
+        default: "main"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Get the chosen version
+        uses: actions/checkout@v7.0.1
+        with:
+          ref: ${{ inputs.version }}
+
+      # Only the public site files are published; cv/ sources and CLAUDE.md stay in the repository.
+      - name: Collect site files
+        run: |
+          mkdir _site
+          cp index.html styles.css script.js _site/
+          cp -R assets _site/
+
+      - uses: actions/configure-pages@v6.0.0
+
+      - uses: actions/upload-pages-artifact@v5.0.0
+        with:
+          path: _site
+
+      - name: Publish
+        id: deployment
+        uses: actions/deploy-pages@v5.0.1

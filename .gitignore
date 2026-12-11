@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Private originals: never upload (the repository is public)
+CV Peter Ulicny.pdf
+Peter_Ulicny_CV_2026_Final.pdf
+AA1D49DA-*.jpeg
+reference/
+
+# Verification screenshots (large, not part of the site)
+screenshots/

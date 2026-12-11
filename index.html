@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>pulicny · Peter Uličný – IT program manažment</title>
+  <meta name="claude:search" content="Bilingual Slovak and English personal website of an IT program manager focused on IT infrastructure, branded pulicny. Visitors switch language, move across an interactive dark roadmap of a data centre migration from site A to site B, follow an animated migration story, browse services and career history and download a PDF CV. Light, minimalist portfolio page with a portrait photo.">
+  <meta name="description" content="Ing. Peter Uličný – IT program manager: migrácie dátových centier, vyraďovanie legacy technológií, divestitúry, hardware refresh, racionalizácia aplikácií a dodávka AI projektov. PRINCE2 Practitioner, ITIL." data-i18n-content="meta.desc">
+  <meta name="theme-color" content="#F6F7F9">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main" data-i18n="skip">Preskočiť na obsah</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="pulicny – úvod" data-i18n-aria="brand.aria">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <rect width="40" height="40" rx="11" fill="currentColor"/>
+          <path d="M13 31V8h6a7 7 0 0 1 7 7" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path class="bm-rest" d="M26 15a7 7 0 0 1-7 7h-6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="1.6 3.4" opacity="0.85"/>
+          <rect class="bm-ms" x="22.6" y="11.6" width="6.8" height="6.8" rx="1.2" transform="rotate(45 26 15)" fill="#9DB1FF" stroke="#fff" stroke-width="1.8"/>
+          <circle cx="13" cy="31" r="3" fill="#fff"/>
+        </svg>
+        <span class="brand-name" aria-hidden="true"><span class="bn-p">p</span>ul<span class="bn-i">ı</span>cny</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hlavná navigácia" data-i18n-aria="nav.aria">
+        <ul class="nav-list" id="nav-list" data-nav-list>
+          <li><a href="#o-mne" data-i18n="nav.about">O mne</a></li>
+          <li><a href="#sluzby" data-i18n="nav.services">Služby</a></li>
+          <li><a href="#pristup" data-i18n="nav.approach">Prístup</a></li>
+          <li><a href="#skusenosti" data-i18n="nav.experience">Skúsenosti</a></li>
+          <li><a href="#kontakt" data-i18n="nav.contact">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <div class="lang-switch" role="group" aria-label="Jazyk / Language">
+          <button type="button" class="lang-btn" data-lang="sk" aria-pressed="true" lang="sk">SK</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" lang="en">EN</button>
+        </div>
+        <button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav-list" data-menu-btn>
+          <span class="visually-hidden" data-i18n="nav.menu">Menu</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-id reveal">
+            <img src="assets/peter-ulicny-avatar.jpg" alt="" width="56" height="56">
+            <p><strong>Ing. Peter Uličný</strong><span data-i18n="hero.role">IT Program Manager</span></p>
+          </div>
+          <h1 id="hero-title" class="reveal" data-delay="1" data-i18n="hero.title">Vediem IT programy od&nbsp;stratégie po&nbsp;spustenie.</h1>
+          <p class="lead reveal" data-delay="2" data-i18n="hero.lead">Vediem medzifunkčné IT programy: migrácie dátových centier, vyraďovanie legacy technológií, divestitúry, obnovu hardvéru a digitálne inovácie vrátane AI. Tímy infraštruktúry, architektúry, bezpečnosti, aplikácií aj prevádzky koordinujem ako jeden celok, aby malo vedenie vždy pravdivý obraz o stave.</p>
+          <div class="hero-actions reveal" data-delay="3">
+            <a class="btn btn-primary" href="#kontakt">
+              <span data-i18n="hero.cta1">Dohodnime si hovor</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-secondary" href="assets/Peter_Ulicny_CV_2026.pdf" download="Peter_Ulicny_CV_2026.pdf">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span data-i18n="cv.download">Stiahnuť CV</span>
+            </a>
+          </div>
+        </div>
+
+        <figure class="roadmap reveal" data-delay="2" data-roadmap aria-hidden="true">
+          <div class="rm-top">
+            <span class="rm-title" data-i18n="rm.title">Migrácia dátového centra</span>
+            <span class="rm-legend"><span class="ms ms-static"></span><span data-i18n="rm.legend">Míľnik</span></span>
+          </div>
+          <div class="rm-route">
+            <span class="rm-site"><b>A</b><span data-i18n="rm.siteA">Pôvodná lokalita</span></span>
+            <span class="rm-path"><span class="rm-path-done" data-rm-progress></span><span class="rm-path-dot" data-rm-dot></span></span>
+            <span class="rm-site rm-site-b"><span data-i18n="rm.siteB">Nová lokalita</span><b>B</b></span>
+          </div>
+          <div class="rm-grid">
+            <span></span>
+            <div class="rm-quarters"><span>Q1</span><span>Q2</span><span>Q3</span><span>Q4</span></div>
+
+            <span class="rm-label" data-i18n="rm.l1">Inventár a závislosti</span>
+            <div class="rm-track" data-start="0" data-end="22"><span class="bar" style="--s:0;--l:22;--i:0"></span><span class="ms" style="--m:22"></span></div>
+
+            <span class="rm-label" data-i18n="rm.l2">Príprava lokality B</span>
+            <div class="rm-track" data-start="12" data-end="44"><span class="bar" style="--s:12;--l:32;--i:1"></span><span class="ms" style="--m:44"></span></div>
+
+            <span class="rm-label" data-i18n="rm.l3">Migračné vlny A&nbsp;→&nbsp;B</span>
+            <div class="rm-track" data-start="38" data-end="82"><span class="bar" style="--s:38;--l:44;--i:2"></span><span class="ms" style="--m:60"></span></div>
+
+            <span class="rm-label" data-i18n="rm.l4">Testy a cutover</span>
+            <div class="rm-track" data-start="62" data-end="90"><span class="bar" style="--s:62;--l:28;--i:3"></span><span class="ms" style="--m:88"></span></div>
+
+            <span class="rm-label" data-i18n="rm.l5">Vypnutie lokality A</span>
+            <div class="rm-track" data-start="84" data-end="100"><span class="bar" style="--s:84;--l:16;--i:4"></span><span class="ms" style="--m:97"></span></div>
+
+            <div class="rm-cursor" data-rm-cursor>
+              <span class="rm-line" data-rm-line><span class="rm-today" data-i18n="rm.today">Dnes</span></span>
+            </div>
+          </div>
+          <figcaption class="rm-foot" data-i18n="rm.hint">Posuňte kurzor po roadmape</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- MIGRATION STORY -->
+    <section class="section section-surface mig" aria-labelledby="mig-title">
+      <div class="container">
+        <div class="mig-head">
+          <p class="kicker reveal" data-i18n="mig.label">Čo riadim</p>
+          <h2 id="mig-title" class="reveal" data-delay="1" data-i18n="mig.title">Od starého dátového centra k&nbsp;novej infraštruktúre</h2>
+        </div>
+        <figure class="mig-figure reveal" data-delay="2">
+          <div class="mig-canvas">
+            <svg class="scene mig-scene" data-scene="migration" viewBox="0 0 1200 280" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"></svg>
+          </div>
+          <p class="mig-hint" data-i18n="mig.hint">Obrázok môžete posunúť do strany.</p>
+          <figcaption>
+            <ol class="mig-steps">
+              <li><span class="mig-num">01</span><strong data-i18n="mig.s1t">Staré dátové centrum</strong><span data-i18n="mig.s1d">Inventár aplikácií, racionalizácia a postupné vypínanie infraštruktúry, ktorú už nepotrebujete.</span></li>
+              <li><span class="mig-num">02</span><strong data-i18n="mig.s2t">Migračné vlny</strong><span data-i18n="mig.s2d">Aplikácie a dáta sa presúvajú po vlnách podľa závislostí, každá s cutover a rollback plánom.</span></li>
+              <li><span class="mig-num">03</span><strong data-i18n="mig.s3t">Nové DC a hardware refresh</strong><span data-i18n="mig.s3d">Nová infraštruktúra, obnovený hardvér a prevádzka pripravená prevziať služby.</span></li>
+              <li><span class="mig-num">04</span><strong data-i18n="mig.s4t">AI workloady</strong><span data-i18n="mig.s4d">Infraštruktúra a dodávka projektov, ktoré prinášajú AI do prevádzky.</span></li>
+            </ol>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="o-mne" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <figure class="portrait reveal">
+          <img src="assets/peter-ulicny-portrait.jpg" width="708" height="886" loading="lazy" alt="Peter Uličný, portrét" data-i18n-alt="about.photoAlt">
+        </figure>
+        <div class="about-copy">
+          <p class="kicker reveal" data-i18n="about.label">O mne</p>
+          <h2 id="about-title" class="reveal" data-delay="1" data-i18n="about.title">Spájam biznis, IT a dodávateľov do jedného tímu.</h2>
+          <div class="prose reveal" data-delay="2">
+            <p data-i18n="about.p1">V IT pracujem viac ako 12 rokov: v prevádzke technológií, transformácii infraštruktúry, prechode služieb do prevádzky a dodávke podnikových programov. Dnes ako IT program manager v Diebold Nixdorf vediem medzifunkčné iniciatívy – migrácie dátových centier, vyraďovanie legacy technológií, divestitúry a digitálne inovácie.</p>
+            <p data-i18n="about.p2">Predtým som ako Service Transition Manager riadil výstavbu IT infraštruktúry a prechod služieb do prevádzky pre medzinárodných klientov z bankovníctva a retailu, napríklad rozsiahlu výmenu platobných terminálov v Európe. V T-Systems som plánoval kapacity cloudových platforiem. Som certifikovaný PRINCE2 Practitioner a mám ITIL Foundation.</p>
+          </div>
+          <ul class="values">
+            <li class="reveal" data-delay="1">
+              <h3 data-i18n="about.v1t">Pravdivý stav, nie zelené semafory</h3>
+              <p data-i18n="about.v1d">Reportujem, ako na tom program naozaj je, aj keď to nie je príjemné. Vedenie tak rozhoduje podľa faktov.</p>
+            </li>
+            <li class="reveal" data-delay="2">
+              <h3 data-i18n="about.v2t">Rozhodnutia v správnom čase</h3>
+              <p data-i18n="about.v2d">Riziká a závislosti otváram skoro, keď je ešte lacné ich riešiť. Nie týždeň pred migračným víkendom.</p>
+            </li>
+            <li class="reveal" data-delay="3">
+              <h3 data-i18n="about.v3t">Prevádzka, ktorá to prevezme</h3>
+              <p data-i18n="about.v3d">Projekt nekončí spustením. Riešenie odovzdávam s dokumentáciou, akceptačnými kritériami a pripravenou podporou.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section section-surface" id="sluzby" aria-labelledby="services-title">
+      <div class="container services-grid">
+        <div class="services-head">
+          <p class="kicker reveal" data-i18n="services.label">Služby</p>
+          <h2 id="services-title" class="reveal" data-delay="1" data-i18n="services.title">S čím vám pomôžem</h2>
+          <p class="muted reveal" data-delay="2" data-i18n="services.lead">Zameriavam sa na IT infraštruktúru a transformáciu. Pracujem ako program alebo project manager, na projekt alebo dlhodobo, priamo vo vašom tíme.</p>
+        </div>
+        <ol class="service-list">
+          <li class="service reveal">
+            <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><rect x="4" y="9" width="13" height="30" rx="2"/><path d="M7 16h7M7 22h7M7 28h7"/><rect x="31" y="9" width="13" height="30" rx="2"/><path d="M34 16h7M34 22h7M34 28h7"/><path class="ic-dash" d="M19 24h9"/><path d="M26 21l3 3-3 3"/><rect class="ic-move" x="18" y="22" width="4" height="4" rx="1" fill="currentColor" stroke="none"/></svg></span>
+            <div>
+              <span class="service-num" aria-hidden="true">01</span>
+              <h3 data-i18n="s1.t">Migrácie dátových centier</h3>
+              <p data-i18n="s1.d">Presun workloadov, aplikácií a služieb do iného dátového centra, privátneho cloudu alebo k externému poskytovateľovi. Discovery, závislosti architektúry a infraštruktúry, migračné vlny, cutover a kontinuita služieb.</p>
+              <p class="service-out" data-i18n="s1.o">Plán migračných vĺn · mapa závislostí · cutover a rollback plán</p>
+            </div>
+          </li>
+          <li class="service reveal">
+            <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><rect x="5" y="9" width="10" height="10" rx="2"/><rect x="19" y="9" width="10" height="10" rx="2"/><rect class="ic-fade" x="33" y="9" width="10" height="10" rx="2"/><rect x="5" y="23" width="10" height="10" rx="2"/><rect class="ic-fade ic-fade-2" x="19" y="23" width="10" height="10" rx="2"/><rect x="33" y="23" width="10" height="10" rx="2"/><path d="M5 40h38"/></svg></span>
+            <div>
+              <span class="service-num" aria-hidden="true">02</span>
+              <h3 data-i18n="s2.t">Racionalizácia aplikácií a vyraďovanie legacy</h3>
+              <p data-i18n="s2.d">Inventár aplikácií, vlastníctvo, hodnota pre biznis, hosting a licencie. Rozhodnutie, čo ponechať, zlúčiť, presunúť alebo vypnúť, a bezpečné vyradenie legacy systémov vrátane identít, serverov a servisných účtov.</p>
+              <p class="service-out" data-i18n="s2.o">Inventár aplikácií · kandidáti na vyradenie · plán vypínania</p>
+            </div>
+          </li>
+          <li class="service reveal">
+            <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><rect x="16" y="16" width="16" height="16" rx="2"/><path d="M20 21h8M20 27h8"/><g class="ic-spin"><path d="M40 24a16 16 0 0 1-26.6 12"/><path d="M8 24a16 16 0 0 1 26.6-12"/><path d="M35 5.5v7h-7"/><path d="M13 42.5v-7h7"/></g></svg></span>
+            <div>
+              <span class="service-num" aria-hidden="true">03</span>
+              <h3 data-i18n="s3.t">Hardware refresh a rollouty</h3>
+              <p data-i18n="s3.d">Výmena zariadení na konci životnosti, napríklad sieťových prepínačov a Wi‑Fi: prioritizácia lokalít, obhliadky, návrh, obstarávanie, inštalácia a testy bez prerušenia prevádzky.</p>
+              <p class="service-out" data-i18n="s3.o">WBS a rozpočty lokalít · harmonogram po lokalitách · riziká a issues</p>
+            </div>
+          </li>
+          <li class="service reveal">
+            <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><rect x="4" y="12" width="17" height="26" rx="2"/><path d="M8 19h9M8 25h9M8 31h9"/><path class="ic-dash" d="M24.5 8v32"/><g class="ic-shift"><rect x="28" y="12" width="16" height="26" rx="2"/><path d="M32 19h8M32 25h8"/><path d="M33 33l3 3 4-5"/></g></svg></span>
+            <div>
+              <span class="service-num" aria-hidden="true">04</span>
+              <h3 data-i18n="s4.t">Divestitúry a odchod z lokalít</h3>
+              <p data-i18n="s4.d">IT oddelenie časti firmy pri predaji alebo odchode z lokality: majetok a zariadenia, infraštruktúra a aplikácie, licencie, prechod používateľov, vyradenie a pripravenosť na Day 1.</p>
+              <p class="service-out" data-i18n="s4.o">Plán IT prechodu · Day 1 pripravenosť · vyradenie infraštruktúry</p>
+            </div>
+          </li>
+          <li class="service reveal">
+            <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><rect x="11" y="11" width="26" height="26" rx="3"/><path d="M18 11V5M24 11V5M30 11V5M18 43v-6M24 43v-6M30 43v-6M11 18H5M11 24H5M11 30H5M43 18h-6M43 24h-6M43 30h-6"/><path d="M19 29l5-9 5 9z" stroke-width="1.5"/><circle class="ic-pulse" cx="24" cy="20" r="2.4" fill="currentColor" stroke="none"/><circle class="ic-pulse ic-pulse-2" cx="19" cy="29" r="2.4" fill="currentColor" stroke="none"/><circle class="ic-pulse ic-pulse-3" cx="29" cy="29" r="2.4" fill="currentColor" stroke="none"/></svg></span>
+            <div>
+              <span class="service-num" aria-hidden="true">05</span>
+              <h3 data-i18n="s5.t">Dodávka AI projektov</h3>
+              <p data-i18n="s5.d">Koordinácia IT dodávky AI riešení: rozsah MVP, infraštruktúra, prístupy, integrácie, plánovanie sprintov, závislosti a pripravenosť na rollout.</p>
+              <p class="service-out" data-i18n="s5.o">Rozsah MVP · plán dodávky · pripravenosť na rollout</p>
+            </div>
+          </li>
+          <li class="service reveal">
+            <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><rect x="4" y="9" width="14" height="30" rx="2"/><path d="M7 16h8M7 22h8M7 28h8"/><path d="M21 24h6"/><path d="M25 21l3 3-3 3"/><rect x="30" y="11" width="14" height="26" rx="2"/><path class="ic-check" d="M33 24.5l3 3 5-6"/></svg></span>
+            <div>
+              <span class="service-num" aria-hidden="true">06</span>
+              <h3 data-i18n="s6.t">Prechod služieb do prevádzky</h3>
+              <p data-i18n="s6.d">Nové riešenie odovzdám tak, aby ho podpora vedela prevziať od prvého dňa: prevádzková pripravenosť, podporná dokumentácia a akceptačné kritériá podľa ITIL.</p>
+              <p class="service-out" data-i18n="s6.o">Plán prechodu · akceptačné checklisty · podporná dokumentácia</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- APPROACH -->
+    <section class="section section-ink" id="pristup" aria-labelledby="approach-title">
+      <div class="container approach-wrap">
+        <svg class="scene net-scene" data-scene="network" viewBox="0 0 420 240" aria-hidden="true" focusable="false"></svg>
+        <div class="approach-head">
+          <p class="kicker reveal" data-i18n="approach.label">Prístup</p>
+          <h2 id="approach-title" class="reveal" data-delay="1" data-i18n="approach.title">Štyri kroky, jeden rytmus</h2>
+          <p class="lead-ink reveal" data-delay="2" data-i18n="approach.lead">Každý program je iný, ale postup, ktorý drží veci pod kontrolou, je vždy rovnaký.</p>
+        </div>
+
+        <div class="tabs reveal" data-tabs>
+          <div class="tab-list" role="tablist" aria-label="Fázy spolupráce" data-i18n-aria="approach.aria">
+            <button type="button" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true" class="tab">
+              <span class="tab-num">01</span><span data-i18n="a1.tab">Porozumieť</span>
+            </button>
+            <button type="button" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1" class="tab">
+              <span class="tab-num">02</span><span data-i18n="a2.tab">Naplánovať</span>
+            </button>
+            <button type="button" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1" class="tab">
+              <span class="tab-num">03</span><span data-i18n="a3.tab">Dodať</span>
+            </button>
+            <button type="button" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false" tabindex="-1" class="tab">
+              <span class="tab-num">04</span><span data-i18n="a4.tab">Odovzdať</span>
+            </button>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1" tabindex="0">
+            <p class="panel-text" data-i18n="a1.d">Ciele, stakeholderi, obmedzenia a riziká. Najprv zmapujeme, čo existuje a čo od čoho závisí, a ujasníme si, čo znamená úspech.</p>
+            <div class="panel-out">
+              <h3 data-i18n="a.out">Výstupy</h3>
+              <ul data-i18n="a1.o"><li>Projektová charta</li><li>Inventár a mapa závislostí</li><li>Úvodný register rizík</li></ul>
+            </div>
+          </div>
+          <div class="tab-panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" tabindex="0" hidden>
+            <p class="panel-text" data-i18n="a2.d">Realistický plán s jasnými míľnikmi, zodpovednosťami a rozpočtom. Závislosti medzi tímami a dodávateľmi sú viditeľné od prvého dňa.</p>
+            <div class="panel-out">
+              <h3 data-i18n="a.out">Výstupy</h3>
+              <ul data-i18n="a2.o"><li>Roadmapa a harmonogram</li><li>Matica zodpovedností (RACI)</li><li>Rozpočet a model riadenia</li></ul>
+            </div>
+          </div>
+          <div class="tab-panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" tabindex="0" hidden>
+            <p class="panel-text" data-i18n="a3.d">Pravidelný rytmus riadenia, transparentný reporting a rozhodnutia v správnom čase. Problémy riešim, kým sú ešte malé.</p>
+            <div class="panel-out">
+              <h3 data-i18n="a.out">Výstupy</h3>
+              <ul data-i18n="a3.o"><li>Pravidelné status reporty</li><li>Riadenie zmien a rizík</li><li>Podklady pre riadiaci výbor</li></ul>
+            </div>
+          </div>
+          <div class="tab-panel" role="tabpanel" id="panel-4" aria-labelledby="tab-4" tabindex="0" hidden>
+            <p class="panel-text" data-i18n="a4.d">Hladké spustenie, odovzdanie do prevádzky a vyhodnotenie prínosov. Podpora vie, čo preberá, a organizácia vie, čo bude ďalej.</p>
+            <div class="panel-out">
+              <h3 data-i18n="a.out">Výstupy</h3>
+              <ul data-i18n="a4.o"><li>Cutover a go-live plán</li><li>Odovzdanie do prevádzky</li><li>Vyhodnotenie a poučenia</li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="skusenosti" aria-labelledby="exp-title">
+      <div class="container exp-grid">
+        <div class="exp-head">
+          <p class="kicker reveal" data-i18n="exp.label">Skúsenosti</p>
+          <h2 id="exp-title" class="reveal" data-delay="1" data-i18n="exp.title">Kde som pracoval</h2>
+          <div class="exp-links reveal" data-delay="2">
+            <a class="text-link" href="assets/Peter_Ulicny_CV_2026.pdf" download="Peter_Ulicny_CV_2026.pdf">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span data-i18n="cv.downloadLong">Stiahnuť CV (PDF, anglicky)</span>
+            </a>
+            <a class="text-link" href="https://www.linkedin.com/in/peter-ulicny-a69520116/" target="_blank" rel="noopener">
+              <span data-i18n="exp.cta">Celý profil na LinkedIn</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <ol class="timeline">
+          <li class="tl-item reveal">
+            <p class="tl-period" data-i18n="e1.period">Súčasná pozícia</p>
+            <h3>IT Program Manager</h3>
+            <p class="tl-co" data-i18n="e1.co">Diebold Nixdorf · Košice</p>
+            <p data-i18n="e1.d">Riadim plány programov, míľniky a governance dodávky. Koordinujem tímy infraštruktúry, architektúry, bezpečnosti, aplikácií a prevádzky, riadim RAID, závislosti, rozhodnutia, zmeny a reporting pre vedenie a pripravujem migrácie, cutover, kontinuitu služieb a odovzdanie do prevádzky.</p>
+            <ul class="tl-projects tl-projects-rich" data-i18n="e1.p">
+              <li><strong>Migrácia dátového centra k externému poskytovateľovi</strong><span class="tl-status">prebieha</span><span class="tl-pd">Presun produkčných workloadov a služieb celého dátového centra do prostredia externého poskytovateľa: discovery, závislosti architektúry a infraštruktúry, governance migrácie, koordinácia dodávateľov, kontinuita, bezpečnosť a odovzdanie do prevádzky. Viac paralelných prúdov naprieč obchodnými divíziami, interným IT a vývojovými prostrediami.</span></li>
+              <li><strong>Vyradenie legacy domény Active Directory</strong><span class="tl-status">prebieha</span><span class="tl-pd">Vyradenie pôvodnej domény vrátane závislostí identít, serverov, sietí, úložísk, aplikácií a servisných účtov, s cieľom znížiť bezpečnostné a prevádzkové riziko.</span></li>
+              <li><strong>AI riešenie pre riadenie logistiky</strong><span class="tl-status">prebieha</span><span class="tl-pd">Koordinácia IT dodávky AI riešenia pre prehľad a podporu rozhodovania v logistike: rozsah MVP, infraštruktúra, prístupy, integrácie, plánovanie sprintov a pripravenosť na rollout.</span></li>
+              <li><strong>IT prechod pri divestitúre</strong><span class="tl-status">2026</span><span class="tl-pd">Governance IT prechodu pri odovzdaní prevádzky v jednej krajine partnerovi: majetok a zariadenia, infraštruktúra a aplikácie, licencie, prechod používateľov, vyradenie a pripravenosť na Day 1, vrátane vymazania dát, vypnutia siete a odvozu zariadení.</span></li>
+              <li><strong>Migrácia zákazníckych služieb do privátneho cloudu</strong><span class="tl-status">dokončené, 2026</span><span class="tl-pd">Presun zákazníckych služieb z regionálnej infraštruktúry do firemného privátneho cloudu. Všetci zákazníci zmigrovaní a pôvodné závislosti odstránené.</span></li>
+              <li><strong>Globálna obnova sieťovej infraštruktúry</strong><span class="tl-status">2024–2025</span><span class="tl-pd">Výmena sieťových prepínačov a bezdrôtovej infraštruktúry na konci životnosti: prioritizácia lokalít, obhliadky, návrh, obstarávanie, inštalácia a testy. Rozsah, WBS, rozpočty lokalít a podpora presunu výrobných častí bez prerušenia výroby.</span></li>
+              <li><strong>Racionalizácia aplikácií naprieč útvarmi</strong><span class="tl-status">2024–2025</span><span class="tl-pd">Posúdenie inventára aplikácií viacerých útvarov – vlastníctvo, hodnota pre biznis, hosting a licencie – triedenie a identifikácia kandidátov na vyradenie.</span></li>
+            </ul>
+          </li>
+          <li class="tl-item reveal">
+            <p class="tl-period">2018 – 2022</p>
+            <h3>Service Transition Manager</h3>
+            <p class="tl-co">Diebold Nixdorf · Košice</p>
+            <p data-i18n="e2.d">Projekty výstavby IT infraštruktúry pre bankovníctvo a retail a prechod IT služieb z návrhu do prevádzky: prevádzková pripravenosť, podporná dokumentácia, akceptačné kritériá a súlad s bezpečnostnými politikami. Vyvinul som webovú aplikáciu na automatizáciu rolloutu a transition manažmentu (Quickbase).</p>
+            <ul class="tl-projects" data-i18n="e2.p">
+              <li><strong>Výmena platobných terminálov</strong> – rozsiahly program pre medzinárodného zákazníka v Európe.</li>
+              <li><strong>Spravovaná služba pre bankomaty</strong> – nasadenie služby na monitoring a správu siete bankomatov veľkej banky vo Veľkej Británii.</li>
+              <li><strong>SaaS platforma pre banku</strong> – nasadenie SaaS platformy pre medzinárodnú banku vrátane výstavby IT infraštruktúry.</li>
+              <li><strong>Rollout pre retailový reťazec</strong> – vývoj, prevádzka a podpora aplikácie Quickbase počas rolloutu vo Francúzsku.</li>
+            </ul>
+          </li>
+          <li class="tl-item reveal">
+            <p class="tl-period">2016 – 2018</p>
+            <h3>Global Capacity Manager for Cloud Products</h3>
+            <p class="tl-co">T-Systems Slovakia · Košice</p>
+            <p data-i18n="e3.d">Plánovanie kapacít cloudových platforiem podľa využitia a prognóz, prognózy hardvéru, kapacitná stratégia s dodávateľmi a CAPEX investície. Nastavenie kapacitného procesu pre nové cloudové produkty vrátane prahových hodnôt a KPI.</p>
+          </li>
+          <li class="tl-item reveal">
+            <p class="tl-period">2014 – 2016</p>
+            <h3>ICB Expert</h3>
+            <p class="tl-co">T-Systems Slovakia · Košice</p>
+            <p data-i18n="e4.d">Interné objednávky, schvaľovanie technických konceptov a správa dokumentácie.</p>
+          </li>
+        </ol>
+
+        <div class="exp-side reveal">
+          <h3 data-i18n="exp.certT">Certifikácie</h3>
+          <ul class="side-list">
+            <li>PRINCE2® Practitioner <span>2018</span></li>
+            <li>PRINCE2® Foundation <span>2018</span></li>
+            <li>ITIL® Foundation <span>2015</span></li>
+          </ul>
+          <h3 data-i18n="exp.toolsT">Nástroje</h3>
+          <p class="side-text" data-i18n="exp.tools">Microsoft Project, Planner (Basic a Premium), Microsoft Lists, SharePoint a Teams, Excel / Gantt / RAID, Power Automate, OneNote a Visio, Quickbase, Jira, Asana, Monday.com</p>
+          <h3 data-i18n="exp.courseT">Kurzy</h3>
+          <ul class="side-list" data-i18n="exp.courses">
+            <li>Agile Practice Workshop, PSM</li>
+            <li>Change Management</li>
+            <li>Efektívna komunikácia, vyjednávanie a prezentácia</li>
+            <li>Advanced Excel, HP Service Manager 9</li>
+            <li>CCNA Foundation 1–4, IPv6, Quickbase University</li>
+          </ul>
+          <h3 data-i18n="exp.eduT">Vzdelanie</h3>
+          <ul class="side-list" data-i18n="exp.edu">
+            <li>Ing. – Technická univerzita v Košiciach <span>2014</span></li>
+            <li>Bc. – Technická univerzita v Košiciach <span>2012</span></li>
+          </ul>
+          <h3 data-i18n="exp.langT">Jazyky</h3>
+          <ul class="side-list" data-i18n="exp.lang">
+            <li>Slovenčina <span>materinský</span></li>
+            <li>Angličtina <span>C1</span></li>
+            <li>Nemčina <span>A2</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-surface contact" id="kontakt" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div>
+          <p class="kicker reveal" data-i18n="contact.label">Kontakt</p>
+          <h2 id="contact-title" class="contact-title reveal" data-delay="1" data-i18n="contact.title">Máte program, ktorý potrebuje pevné vedenie?</h2>
+          <p class="lead reveal" data-delay="2" data-i18n="contact.lead">Napíšte mi, o čo ide. Ozvem sa a dohodneme si krátky úvodný hovor.</p>
+          <div class="hero-actions reveal" data-delay="3">
+            <a class="btn btn-primary" href="mailto:pr.ulicny@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16v12H4zM4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              <span data-i18n="contact.cta">Napíšte mi e-mail</span>
+            </a>
+            <a class="btn btn-secondary" href="https://www.linkedin.com/in/peter-ulicny-a69520116/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.6 4.77 6V21h-4v-5.1c0-1.22-.02-2.8-1.7-2.8-1.71 0-1.97 1.33-1.97 2.7V21h-4z" fill="currentColor"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+        <dl class="contact-list reveal" data-delay="2">
+          <div>
+            <dt data-i18n="contact.emailT">E-mail</dt>
+            <dd><a href="mailto:pr.ulicny@gmail.com">pr.ulicny@gmail.com</a></dd>
+          </div>
+          <div>
+            <dt data-i18n="contact.phoneT">Telefón</dt>
+            <dd><a href="tel:+421907083191">+421 907 083 191</a></dd>
+          </div>
+          <div>
+            <dt data-i18n="contact.locT">Pôsobisko</dt>
+            <dd data-i18n="contact.loc">Košice · na mieste aj na diaľku</dd>
+          </div>
+          <div>
+            <dt>CV</dt>
+            <dd><a href="assets/Peter_Ulicny_CV_2026.pdf" download="Peter_Ulicny_CV_2026.pdf" data-i18n="cv.file">PDF na stiahnutie</a></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand brand-small" href="#top" aria-label="pulicny – späť hore" data-i18n-aria="footer.topAria">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <rect width="40" height="40" rx="11" fill="currentColor"/>
+          <path d="M13 31V8h6a7 7 0 0 1 7 7" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path class="bm-rest" d="M26 15a7 7 0 0 1-7 7h-6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="1.6 3.4" opacity="0.85"/>
+          <rect class="bm-ms" x="22.6" y="11.6" width="6.8" height="6.8" rx="1.2" transform="rotate(45 26 15)" fill="#9DB1FF" stroke="#fff" stroke-width="1.8"/>
+          <circle cx="13" cy="31" r="3" fill="#fff"/>
+        </svg>
+        <span class="brand-name" aria-hidden="true"><span class="bn-p">p</span>ul<span class="bn-i">ı</span>cny</span>
+      </a>
+      <p class="footer-meta">© <span data-year>2026</span> Ing. Peter Uličný · Košice</p>
+      <a class="text-link" href="#top" data-i18n="footer.top">Späť hore</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

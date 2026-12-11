@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CV – Ing. Peter Uličný – IT Program Manager</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap">
+<style>
+  /* Print source for assets/Peter_Ulicny_CV_2026.pdf (two A4 pages). Rebuild: see cv/README.md */
+  :root {
+    --ink: #0E1726;
+    --text: #1F2937;
+    --muted: #5B6472;
+    --line: #E1E5EC;
+    --accent: #2446C9;
+    --accent-light: #9DB1FF;
+  }
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    font-size: 8.7pt;
+    line-height: 1.45;
+    color: var(--text);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  h1, h2, h3, h4 { margin: 0; }
+  p, ul { margin: 0; }
+  ul { padding: 0; list-style: none; }
+
+  .page {
+    width: 210mm;
+    height: 297mm;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    break-after: page;
+  }
+  .page:last-child { break-after: auto; }
+  .page-cont .body { padding-top: 14mm; }
+
+  /* ---------- Header band (page 1) ---------- */
+  .head {
+    display: flex;
+    align-items: center;
+    gap: 7mm;
+    padding: 9mm 14mm;
+    background: var(--ink);
+    color: #fff;
+  }
+  .photo {
+    width: 27mm;
+    height: 27mm;
+    flex: none;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 0.7mm solid rgba(255, 255, 255, 0.9);
+  }
+  .head-text { flex: 1; min-width: 0; }
+  h1 {
+    font-family: "Manrope", sans-serif;
+    font-size: 23pt;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.05;
+  }
+  h1 small { font-size: 0.55em; font-weight: 700; color: var(--accent-light); letter-spacing: 0; margin-right: 1.5mm; vertical-align: 0.2em; }
+  .role { margin-top: 1.6mm; font-size: 10.5pt; font-weight: 600; color: var(--accent-light); }
+  .contact {
+    margin-top: 3.2mm;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1mm 5.5mm;
+    font-size: 8.2pt;
+    color: #D5DBE6;
+  }
+  .contact li { display: inline-flex; align-items: center; gap: 1.6mm; }
+  .contact svg { width: 3.2mm; height: 3.2mm; flex: none; color: var(--accent-light); }
+
+  /* ---------- Slim header (page 2) ---------- */
+  .head-slim {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 7mm 14mm 4mm;
+    border-bottom: 0.3mm solid var(--line);
+    font-size: 8pt;
+    color: var(--muted);
+  }
+  .head-slim b { font-family: "Manrope", sans-serif; font-size: 11pt; font-weight: 800; color: var(--ink); }
+
+  /* ---------- Body ---------- */
+  .body {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 52mm;
+    gap: 0 8mm;
+    padding: 7.5mm 14mm 6mm;
+    align-content: start;
+  }
+  .main { min-width: 0; }
+  .side { min-width: 0; padding-left: 7mm; border-left: 0.3mm solid var(--line); }
+
+  h2 {
+    display: flex;
+    align-items: center;
+    gap: 2.5mm;
+    font-size: 7.6pt;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 2.6mm;
+  }
+  h2::after { content: ""; flex: 1; height: 0.3mm; background: var(--line); }
+  section + section { margin-top: 5.6mm; }
+
+  .profile { font-size: 9.1pt; line-height: 1.52; text-align: justify; hyphens: auto; }
+
+  .emp-head { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+  .emp-head h3 { font-family: "Manrope", sans-serif; font-size: 10.6pt; font-weight: 800; color: var(--ink); letter-spacing: -0.01em; }
+  .emp-head span { flex: none; font-size: 8.2pt; font-weight: 600; color: var(--muted); }
+  .emp-sub { margin-top: 0.6mm; font-size: 9.2pt; font-weight: 700; color: var(--accent); }
+
+  .bullets { margin-top: 1.8mm; display: grid; gap: 0.9mm; }
+  .bullets li { position: relative; padding-left: 3.4mm; }
+  .bullets li::before {
+    content: "";
+    position: absolute;
+    left: 0.4mm;
+    top: 1.8mm;
+    width: 1.2mm;
+    height: 0.35mm;
+    background: var(--accent);
+  }
+
+  /* Projects */
+  .proj { padding-block: 2.3mm; border-top: 0.3mm solid var(--line); break-inside: avoid; }
+  .proj:last-child { border-bottom: 0.3mm solid var(--line); }
+  .proj-head { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+  .proj h4 { font-size: 9.1pt; font-weight: 700; color: var(--ink); }
+  .proj-head span { flex: none; font-size: 7.6pt; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent); }
+  .proj p { margin-top: 0.8mm; color: var(--text); text-align: justify; hyphens: auto; }
+
+  /* Earlier roles */
+  .job + .job { margin-top: 3.4mm; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+  .job h4 { font-size: 9.2pt; font-weight: 700; color: var(--ink); }
+  .job h4 em { font-style: normal; font-weight: 600; color: var(--accent); }
+  .job-head span { flex: none; font-size: 8pt; color: var(--muted); }
+  .job p { margin-top: 0.8mm; text-align: justify; hyphens: auto; }
+
+  /* Sidebar */
+  .side li { padding-block: 0.55mm; }
+  .tags li { font-weight: 600; color: var(--ink); }
+  .row { display: flex; justify-content: space-between; gap: 2mm; }
+  .row b { font-weight: 600; color: var(--ink); }
+  .row span { flex: none; color: var(--muted); font-size: 8pt; }
+  .plain li { color: var(--text); }
+  .edu li + li { margin-top: 1.4mm; }
+  .edu b { display: block; font-weight: 600; color: var(--ink); }
+  .edu span { display: block; color: var(--muted); font-size: 8pt; }
+
+  .foot {
+    margin-top: auto;
+    padding: 3mm 14mm 6mm;
+    font-size: 7.6pt;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+  }
+
+  @media screen {
+    body { background: #E5E8EE; padding: 10mm 0; }
+    .page { margin: 0 auto 10mm; background: #fff; box-shadow: 0 10px 40px rgba(14, 23, 38, 0.15); }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1 ============ -->
+<div class="page">
+  <header class="head">
+    <img class="photo" src="../assets/peter-ulicny-square.jpg" alt="Peter Uličný">
+    <div class="head-text">
+      <h1><small>Ing.</small>Peter Uličný</h1>
+      <p class="role">IT Program Manager</p>
+      <ul class="contact">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></svg>Košice, Slovakia</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>+421 907 083 191</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>pr.ulicny@gmail.com</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.6 4.77 6V21h-4v-5.1c0-1.22-.02-2.8-1.7-2.8-1.71 0-1.97 1.33-1.97 2.7V21h-4z" fill="currentColor"/></svg>linkedin.com/in/peter-ulicny-a69520116</li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="body">
+    <main class="main">
+      <section>
+        <h2>Profile</h2>
+        <p class="profile">IT Program Manager with 12+ years of experience across technology operations, infrastructure transformation, service transition and enterprise program delivery. Leads cross-functional initiatives involving data-center migrations, legacy technology retirement, divestitures and digital innovation.</p>
+      </section>
+
+      <section>
+        <h2>Current role</h2>
+        <div class="emp-head"><h3>Diebold Nixdorf, Košice</h3><span>with the company since 2018</span></div>
+        <p class="emp-sub">IT Program Manager</p>
+        <ul class="bullets">
+          <li>Lead program plans, milestones and delivery governance.</li>
+          <li>Coordinate infrastructure, architecture, security, application and operations teams.</li>
+          <li>Manage RAID, dependencies, decisions, change control and executive reporting.</li>
+          <li>Drive migration readiness, cutover, service continuity and operational handover.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Programs &amp; projects</h2>
+        <div class="proj">
+          <div class="proj-head"><h4>Data Center Migration to a Third-Party Provider</h4><span>ongoing</span></div>
+          <p>Coordinating the transition of business workloads and data-center services to an external hosting provider. Covers discovery, architecture and infrastructure dependencies, migration governance, vendor coordination, continuity, security and operational handover. Multi-stream program spanning several business divisions, internal IT operations and development/test environments. Supported program mobilization and coordination of hosting-exit dependencies, including technical, contractual and security interfaces.</p>
+        </div>
+        <div class="proj">
+          <div class="proj-head"><h4>Legacy Active Directory Domain Decommission</h4><span>ongoing</span></div>
+          <p>Managing a multi-workstream initiative to retire a legacy Active Directory domain, addressing identity, server, network, storage, application and service-account dependencies, and reducing security and operational risk.</p>
+        </div>
+        <div class="proj">
+          <div class="proj-head"><h4>AI-Enabled Logistics Solution</h4><span>ongoing</span></div>
+          <p>Managing IT delivery coordination for an AI-enabled logistics visibility and decision-support solution. Aligning business and technical teams on MVP scope, infrastructure, access, integrations, sprint planning, dependencies and rollout readiness.</p>
+        </div>
+        <div class="proj">
+          <div class="proj-head"><h4>IT Transition for a Divestiture</h4><span>2026</span></div>
+          <p>Coordinated IT transition governance for the transfer of a country operation to a partner, covering assets and devices, infrastructure and applications, licensing, user transition, decommissioning and Day 1 readiness. Coordinated infrastructure decommissioning in line with the site exit schedule, including device data erasure, network shutdown, equipment removal and termination of internet services.</p>
+        </div>
+      </section>
+    </main>
+
+    <aside class="side">
+      <section>
+        <h2>Expertise</h2>
+        <ul class="tags">
+          <li>Program governance</li>
+          <li>IT transformation</li>
+          <li>Infrastructure migration</li>
+          <li>Application rationalization</li>
+          <li>Service transition</li>
+          <li>Risk &amp; dependencies</li>
+          <li>Vendor coordination</li>
+          <li>Executive reporting</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Certifications</h2>
+        <ul>
+          <li class="row"><b>PRINCE2® Practitioner</b><span>2018</span></li>
+          <li class="row"><b>PRINCE2® Foundation</b><span>2018</span></li>
+          <li class="row"><b>ITIL® Foundation</b><span>2015</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Languages</h2>
+        <ul>
+          <li class="row"><b>Slovak</b><span>native</span></li>
+          <li class="row"><b>English</b><span>C1</span></li>
+          <li class="row"><b>German</b><span>A2</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>PM tools</h2>
+        <ul class="plain">
+          <li>Microsoft Project</li>
+          <li>Planner Basic &amp; Premium</li>
+          <li>Microsoft Lists</li>
+          <li>SharePoint &amp; Teams</li>
+          <li>Excel / Gantt / RAID</li>
+          <li>Power Automate</li>
+          <li>OneNote &amp; Visio</li>
+          <li>Quickbase</li>
+          <li>Jira · Asana · Monday.com</li>
+        </ul>
+      </section>
+    </aside>
+  </div>
+
+</div>
+
+<!-- ============ PAGE 2 ============ -->
+<div class="page page-cont">
+
+  <div class="body">
+    <main class="main">
+      <section>
+        <h2>Programs &amp; projects (continued)</h2>
+        <div class="proj">
+          <div class="proj-head"><h4>Customer Services Migration to Private Cloud</h4><span>completed, 2026</span></div>
+          <p>Managed the migration of customer services from regional infrastructure to the company’s private cloud, coordinating infrastructure build, customer connectivity and transition. All customers migrated and legacy dependencies removed.</p>
+        </div>
+        <div class="proj">
+          <div class="proj-head"><h4>Global Network Hardware Refresh</h4><span>2024–2025</span></div>
+          <p>Led the replacement of end-of-life network switches and wireless infrastructure, overseeing site prioritization, surveys, design, procurement, installation and testing. Defined the project scope and 2025 objectives, prepared project documentation, a work breakdown structure and site budgets, led project meetings, and tracked risks and issues. Coordinated infrastructure and network activities to support the relocation of manufacturing units and maintain production continuity.</p>
+        </div>
+        <div class="proj">
+          <div class="proj-head"><h4>Application Rationalization across Business Functions</h4><span>2024–2025</span></div>
+          <p>Led workstreams assessing application inventories, ownership, business value, hosting and licensing across several business functions. Coordinated initial triage, categorization, optimization opportunities and decommissioning candidates. Co-managed an application portfolio workstream, aligning application owners and stakeholders on inventory review, disposition and reporting.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Earlier experience</h2>
+        <div class="job">
+          <div class="job-head"><h4>Service Transition Manager · <em>Diebold Nixdorf</em></h4><span>2018 – 2022</span></div>
+          <p>Managed banking and retail IT infrastructure builds, service transitions and support handovers for international customers, including a large-scale payment terminal replacement program across Europe, a managed ATM monitoring service for a UK bank, a SaaS platform deployment for an international bank, and a rollout application for a retail chain. Built a Quickbase application to automate rollout and transition management.</p>
+        </div>
+        <div class="job">
+          <div class="job-head"><h4>Global Capacity Manager · <em>T-Systems</em></h4><span>2016 – 2018</span></div>
+          <p>Cloud capacity forecasting, hardware and vendor planning, utilization analysis, KPIs, process improvements and CAPEX inputs.</p>
+        </div>
+        <div class="job">
+          <div class="job-head"><h4>ICB Expert · <em>T-Systems</em></h4><span>2014 – 2016</span></div>
+          <p>Internal orders, technical concept approvals and documentation.</p>
+        </div>
+      </section>
+    </main>
+
+    <aside class="side">
+      <section>
+        <h2>Education</h2>
+        <ul class="edu">
+          <li><b>Ing. / Master’s · 2014</b><span>Engineering Surveying &amp; Real Estate Register</span></li>
+          <li><b>Bachelor’s · 2012</b><span>Geodesy &amp; GIS</span></li>
+          <li><span>Technical University of Košice</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Training</h2>
+        <ul class="plain">
+          <li>Agile Practice Workshop</li>
+          <li>PSM training</li>
+          <li>Change Management</li>
+          <li>Effective Communication, Negotiation &amp; Presentation</li>
+          <li>Advanced Excel</li>
+          <li>HP Service Manager 9</li>
+          <li>IPv6</li>
+          <li>CCNA Foundation 1–4</li>
+          <li>Quickbase University</li>
+        </ul>
+      </section>
+    </aside>
+  </div>
+
+</div>
+
+</body>
+</html>
